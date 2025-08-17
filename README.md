@@ -1,7 +1,7 @@
-
 <p align="center">
   <img src="https://img.shields.io/badge/Frontend-JS%2FHTML%2FCSS-blue?style=for-the-badge&logo=javascript" />
   <img src="https://img.shields.io/badge/Backend-SQL%2FMongoDB-green?style=for-the-badge&logo=mongodb" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
   <img src="https://img.shields.io/badge/Algorithms-%F0%9F%92%AA-important?style=for-the-badge" />
 </p>
 
@@ -61,6 +61,7 @@ Focused on mastering frontend technologies and building real-world projects.
   Learning database skills for robust solutions.
 
 - **Algorithms & Data Structures:**  
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />  
   Solving coding challenges to sharpen my problem-solving skills.
 
 ---
